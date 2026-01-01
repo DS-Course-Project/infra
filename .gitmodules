@@ -1,0 +1,18 @@
+[submodule "ticket"]
+	path = ticket
+	url = https://github.com/DS-Course-Project/Tickiting-Management-service.git
+[submodule "data"]
+	path = data
+	url = https://github.com/DS-Course-Project/Data-analytics-service.git
+[submodule "api-gateway"]
+	path = api-gateway
+	url = https://github.com/DS-Course-Project/gateway.git
+[submodule "notification"]
+	path = notification
+	url = https://github.com/DS-Course-Project/notification-service.git
+[submodule "client"]
+	path = client
+	url = https://github.com/DS-Course-Project/client.git
+[submodule "auth"]
+	path = auth
+	url = https://github.com/DS-Course-Project/Auth-Service.git
